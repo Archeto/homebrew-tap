@@ -1,13 +1,13 @@
 cask "wardmast" do
-  version "0.6.65"
+  version "0.6.66"
 
   on_arm do
-    sha256 "d3db8193b863751f0c9b65ffd7027c5cfd54214afe4ab2dc3ec5874c981a7f45"
-    url "https://github.com/Wardmast/wardmast/releases/download/v0.6.65/Wardmast-0.6.65-macos-arm64-unsigned.dmg"
+    sha256 "ffc02e2402ec05f70e4fcf2d2a1c815f695689b66747522013a811a345945291"
+    url "https://github.com/Wardmast/wardmast/releases/download/v0.6.66/Wardmast-0.6.66-macos-arm64-unsigned.dmg"
   end
   on_intel do
-    sha256 "19bb2b2039277260b4bf7a8c714b32db337dfa7caa3913d272532d8094489f76"
-    url "https://github.com/Wardmast/wardmast/releases/download/v0.6.65/Wardmast-0.6.65-macos-x86_64-unsigned.dmg"
+    sha256 "e9b3a83129b23c5ea4d74896b247ce4e07f20035f4e559c4b4456c910b03c151"
+    url "https://github.com/Wardmast/wardmast/releases/download/v0.6.66/Wardmast-0.6.66-macos-x86_64-unsigned.dmg"
   end
   name "Wardmast"
   desc "Coordinator for AI coding agents (desktop app)"
