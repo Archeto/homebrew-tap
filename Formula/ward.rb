@@ -1,9 +1,9 @@
 class Ward < Formula
   desc "Command-line client for Wardmast (an Erlang escript)"
   homepage "https://github.com/Wardmast/wardmast"
-  url "https://github.com/Wardmast/wardmast/releases/download/v0.6.66/ward"
-  version "0.6.66"
-  sha256 "5d56476eee5e05d6fc60bfff6f11cfc95bcc41a4d2905d90eb64bc7876777b87"
+  url "https://github.com/Wardmast/wardmast/releases/download/v0.6.67/ward"
+  version "0.6.67"
+  sha256 "f2ab4a7651cbb6261116ac5d9f66150c312e3a0cd82a95788183f03a793deb4a"
   license :cannot_represent
 
   depends_on "erlang"
