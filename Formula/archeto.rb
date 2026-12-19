@@ -1,9 +1,9 @@
 class Archeto < Formula
   desc "Command-line client for Archeto (an Erlang escript)"
   homepage "https://github.com/Archeto/archeto"
-  url "https://github.com/Archeto/archeto/releases/download/v0.6.70/archeto"
-  version "0.6.70"
-  sha256 "e8ed62e6019747827550c63751872547356d09a7e35c5c643a9fb81d02fcace4"
+  url "https://github.com/Archeto/archeto/releases/download/v0.6.71/archeto"
+  version "0.6.71"
+  sha256 "964f68ad17c4e4445da1cd2e25d0abd1b830129689046ba42a4e1c3bec077f91"
   license :cannot_represent
 
   depends_on "erlang"
