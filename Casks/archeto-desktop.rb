@@ -1,17 +1,21 @@
 cask "archeto-desktop" do
-  version "0.6.72"
+  version "0.6.73"
 
   on_arm do
-    sha256 "881fa1aece1b2c4cf75a96b19c5fa37f6d02e895fd9399cc16be5194113b06fd"
-    url "https://github.com/Archeto/archeto/releases/download/v0.6.72/Archeto-0.6.72-macos-arm64-unsigned.dmg"
+    sha256 "2dd325fff8aa35f267812ba1a8227930879deb7c9b7e3fe55554543b1f412d3e"
+    url "https://github.com/Archeto/archeto/releases/download/v0.6.73/Archeto-0.6.73-macos-arm64-unsigned.dmg"
   end
   on_intel do
-    sha256 "c84d124d62708cb64c1f91486e77d9d47fc03d417b7ee1813c5f3b5608cd95b7"
-    url "https://github.com/Archeto/archeto/releases/download/v0.6.72/Archeto-0.6.72-macos-x86_64-unsigned.dmg"
+    sha256 "5fdb8238c5781064954f4c2413a8e67e5713839c04e0274eaaa2df1431ebc296"
+    url "https://github.com/Archeto/archeto/releases/download/v0.6.73/Archeto-0.6.73-macos-x86_64-unsigned.dmg"
   end
   name "Archeto"
   desc "Coordinator for AI coding agents (desktop app)"
   homepage "https://github.com/Archeto/archeto"
+
+  # Casks have no `license` stanza (that DSL is formula-only), so the SPDX id
+  # FSL-1.1-ALv2 cannot go here. The app bundle carries it in its own metadata
+  # (desktop/src-tauri/tauri.conf.json, bundle.license).
 
   depends_on macos: ">= :ventura"
 
