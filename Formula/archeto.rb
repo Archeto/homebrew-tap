@@ -1,9 +1,9 @@
 class Archeto < Formula
   desc "Command-line client for Archeto (an Erlang escript)"
   homepage "https://github.com/Archeto/archeto"
-  url "https://github.com/Archeto/archeto/releases/download/v0.6.73/archeto"
-  version "0.6.73"
-  sha256 "4bd123a300c01f94cc70fc52d66cb257fcb9001b16fe1fe045f68294936486bf"
+  url "https://github.com/Archeto/archeto/releases/download/v0.6.74/archeto"
+  version "0.6.74"
+  sha256 "c5cd60ff53f08a61d783176da2aebf86afcb06d317a1b2bbc95c6dcd7fc0f6fa"
   # SPDX id for the Functional Source License
   # (Homebrew formulae take any SPDX id as a string).
   license "FSL-1.1-ALv2"
