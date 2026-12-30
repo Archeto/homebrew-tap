@@ -1,13 +1,13 @@
 cask "archeto-desktop" do
-  version "0.6.83"
+  version "0.6.84"
 
   on_arm do
-    sha256 "25524afcdf40e6ed9d757917174b6ffebfcf9be3f6df0c417d1b71e04cfcd64b"
-    url "https://github.com/Archeto/archeto/releases/download/v0.6.83/Archeto-0.6.83-macos-arm64-unsigned.dmg"
+    sha256 "df1aab263f17a974d5f609a0c9a8c1b7cce2478e356a41c76a4e5d9c7d2b41b0"
+    url "https://github.com/Archeto/archeto/releases/download/v0.6.84/Archeto-0.6.84-macos-arm64-unsigned.dmg"
   end
   on_intel do
-    sha256 "c05a780ee9eaeedcb1418928b4c5ebfbd06656fe9377b24fd0afcd30378fe9b2"
-    url "https://github.com/Archeto/archeto/releases/download/v0.6.83/Archeto-0.6.83-macos-x86_64-unsigned.dmg"
+    sha256 "ff4daebbb999960fe6b23fd8d134f3e5d6d61d408bdd2a6951972e728e78dc54"
+    url "https://github.com/Archeto/archeto/releases/download/v0.6.84/Archeto-0.6.84-macos-x86_64-unsigned.dmg"
   end
   name "Archeto"
   desc "Coordinator for AI coding agents (desktop app)"
